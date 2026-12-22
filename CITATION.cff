@@ -1,0 +1,13 @@
+
+```yaml
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "vesicle-sfno: Code for 'Field versus coefficient neural emulators for vesicle dynamics'"
+authors:
+  - family-names: "Fahim"
+    given-names: "Houda"
+    affiliation: "Applied Mathematics and Computer Science Laboratory (LMAI), Cadi Ayyad University"
+version: "1.0"
+doi: "10.5281/zenodo.25533364"   
+date-released: "2026-12-22"     
+license: "MIT"
